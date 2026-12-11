@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Project-specific security
+config.py
+Sec_credentials.py
+
+# Local project data
+data/
+*.csv
+
+# Python virtual environment
+.venv/
