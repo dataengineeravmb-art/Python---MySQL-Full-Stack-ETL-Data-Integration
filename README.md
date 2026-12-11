@@ -192,8 +192,6 @@ The application uses the following configuration parameters:
 
 Database credentials are maintained separately from the main ETL script.
 
-**Security:** Never upload actual database credentials or sensitive connection details to GitHub.
-
 ## 11. Execution Instructions
 
 1. Clone the repository.
