@@ -1,4 +1,5 @@
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/608d3fb7-e11f-496b-bf60-9ca90b2280c6" /># Python & MySQL – Full Stack ETL Data Integration
+
+# Python & MySQL – Full Stack ETL Data Integration
 
 **An End-to-End ETL Automation Project using Python, Pandas and MySQL**
 
